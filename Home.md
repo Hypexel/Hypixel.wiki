@@ -1,0 +1,2 @@
+# Hypexel Wiki
+UNDER CONSTRUCTION
